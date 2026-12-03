@@ -33,6 +33,10 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Licencia
+
+Código bajo [MIT](LICENSE).
+
 ---
 
 <sub>Un trabajo de <b>Lina Paola Solórzano Prieto</b>, arquitecta · <a href="https://atmosferas.xyz">atmosferas.xyz</a> · <a href="https://github.com/LinaPSP">más trabajos</a></sub>
